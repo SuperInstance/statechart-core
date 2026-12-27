@@ -1,0 +1,11 @@
+[package]
+name = "statechart-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Hierarchical statecharts with guards, event bubbling, and unreachable/dead-state analysis"
+repository = "https://github.com/SuperInstance/statechart-core"
+keywords = ["statechart", "state-machine", "hsm", "scxml"]
+categories = ["science", "mathematics"]
+[dependencies]
